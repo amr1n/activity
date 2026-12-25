@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-grey-100">
+    <header class=" flex items-center justify-between bg-white px-7 py-4 shadow-sm">
+     <nav aria-label="Main navigation" class="hidden items-center gap-4 md:flex">
+        <a href="" class="rounded-lg px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-blue-600">Activities</a>
+        <a href="" class="rounded-lg px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-blue-600">Contact</a>
+        <a href="" class="rounded-lg px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-blue-600">Gallery</a>
+        </nav>
+
+
+        <details class="relative ml-auto md:hidden"><summary class="cursor-pointer list-none rounded-lg border px-4 py-2 text-gray-700 hover:bg-gray-50">
+            Menu &#9662;
+        </summary>
+        <nav aria-label="Mobile-navigation" class="absolute right-0 mt-2 grid w-48 gap-2 rounded-xl border bg-white p-3 shadow-lg">
+         <a href="" class="rounded-lg px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-blue-600">Activities</a>
+         <a href="" class="rounded-lg px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-blue-600">Contact</a>
+         <a href="" class="rounded-lg px-4 py-2 text-gray-600 hover:bg-blue-50 hover:text-blue-600">Gallery</a></nav>
+    </details>
+    </header>
+    <section class="mx-auto max-w-6xl p-2 ">
+        <div class=" flex flex-col gap-4 lg:flex-row">
+            <div class="flex flex-col gap-4 lg:flex-[1.2]">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAHOud-iyhsu_VhxexMVjkX_rNdiDjbQ6IBHu0fKPzGQ&s=10" alt="" class="h-64 w-full rounded-2xl object-cover sm:h-96 lg:h-80">
+                <div class="flex flex-col gap-4 sm:flex-row"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAHOud-iyhsu_VhxexMVjkX_rNdiDjbQ6IBHu0fKPzGQ&s=10"
+                    alt="" class="h-52 w-full rounded-2xl object-cover sm:flex-1">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAHOud-iyhsu_VhxexMVjkX_rNdiDjbQ6IBHu0fKPzGQ&s=10"
+                    alt="" class="h-52 w-full rounded-2xl object-cover sm:flex-1"></div>
+            </div>
+        </div>
+    </section>
+    
+</body>
+
+</html>
